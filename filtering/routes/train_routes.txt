@@ -1,0 +1,514 @@
+route_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color
+BDBR-4483,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDBR-4484,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDBR-4486,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDBR-4616,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDBR-4617,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDBR-4656,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDBR-4657,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDBR-4658,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDBR-4681,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDBR-4682,BDBR,Airport - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDCL-4681,BDCL,Airport - Cleveland,,2,https://www.translink.com.au,00447C,FFFFFF
+BDCL-4682,BDCL,Airport - Cleveland,,2,https://www.translink.com.au,00447C,FFFFFF
+BDVL-4483,BDVL,Airport - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDVL-4484,BDVL,Airport - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDVL-4485,BDVL,Airport - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDVL-4486,BDVL,Airport - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BDVL-4487,BDVL,Airport - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BNBN-4616,BNBN,Beenleigh - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBN-4617,BNBN,Beenleigh - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBN-4656,BNBN,Beenleigh - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBN-4657,BNBN,Beenleigh - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBN-4658,BNBN,Beenleigh - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBN-4681,BNBN,Beenleigh - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBN-4682,BNBN,Beenleigh - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBR-4483,BNBR,Beenleigh - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBR-4484,BNBR,Beenleigh - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBR-4485,BNBR,Beenleigh - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBR-4486,BNBR,Beenleigh - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNBR-4487,BNBR,Beenleigh - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNFG-4483,BNFG,Beenleigh - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNFG-4484,BNFG,Beenleigh - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNFG-4485,BNFG,Beenleigh - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNFG-4486,BNFG,Beenleigh - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNFG-4487,BNFG,Beenleigh - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BNVL-4616,BNVL,Beenleigh - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,FFFFFF
+BNVL-4617,BNVL,Beenleigh - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,FFFFFF
+BNVL-4656,BNVL,Beenleigh - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,FFFFFF
+BNVL-4657,BNVL,Beenleigh - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,FFFFFF
+BNVL-4658,BNVL,Beenleigh - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,FFFFFF
+BNVL-4681,BNVL,Beenleigh - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,FFFFFF
+BNVL-4682,BNVL,Beenleigh - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,FFFFFF
+BRBD-4483,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4484,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4485,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4486,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4487,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4616,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4617,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4656,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4657,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4658,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4681,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBD-4682,BRBD,Brisbane City - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,FFC425,000000
+BRBN-4483,BRBN,Brisbane City - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BRBN-4484,BRBN,Brisbane City - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BRBN-4485,BRBN,Brisbane City - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BRBN-4486,BRBN,Brisbane City - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BRBN-4487,BRBN,Brisbane City - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/beenleigh-line,E31837,FFFFFF
+BRBR-4483,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRBR-4484,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRBR-4486,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRBR-4616,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRBR-4617,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRBR-4656,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRBR-4657,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRBR-4658,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRBR-4681,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRBR-4682,BRBR,Brisbane City - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/airport-line,A0A0A0,FFFFFF
+BRCA-4483,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4484,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4485,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4486,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4487,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4616,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4617,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4656,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4657,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4658,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4681,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCA-4682,BRCA,Brisbane City - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+BRCL-4483,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4484,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4485,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4486,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4487,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4616,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4617,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4656,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4657,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4658,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4681,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRCL-4682,BRCL,Brisbane City - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+BRDB-4483,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRDB-4484,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRDB-4485,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRDB-4486,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRDB-4487,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRDB-4616,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRDB-4617,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRDB-4656,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRDB-4657,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRDB-4658,BRDB,Brisbane City - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+BRFG-4483,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4484,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4485,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4486,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4487,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4616,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4617,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4656,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4657,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4658,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4681,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRFG-4682,BRFG,Brisbane City - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+BRGY-4483,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4484,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4485,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4486,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4487,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4616,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4617,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4656,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4657,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4658,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4681,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRGY-4682,BRGY,Brisbane City - Gympie North,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRIP-4483,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4484,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4485,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4486,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4487,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4616,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4617,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4656,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4657,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4658,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4681,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRIP-4682,BRIP,Brisbane City - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRNA-4483,BRNA,Brisbane City - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRNA-4484,BRNA,Brisbane City - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRNA-4486,BRNA,Brisbane City - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRNA-4681,BRNA,Brisbane City - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRNA-4682,BRNA,Brisbane City - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+BRRP-4483,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4484,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4485,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4486,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4487,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4616,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4617,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4656,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4657,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4658,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4681,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRP-4682,BRRP,Brisbane City - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+BRRW-4483,BRRW,Brisbane City - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRRW-4484,BRRW,Brisbane City - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRRW-4486,BRRW,Brisbane City - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRRW-4681,BRRW,Brisbane City - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRRW-4682,BRRW,Brisbane City - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+BRSH-4483,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4484,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4485,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4486,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4487,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4616,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4617,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4656,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4657,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4658,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4681,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSH-4682,BRSH,Brisbane City - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+BRSP-4483,BRSP,Brisbane City - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+BRSP-4484,BRSP,Brisbane City - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+BRSP-4486,BRSP,Brisbane City - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+BRSP-4487,BRSP,Brisbane City - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+BRSP-4617,BRSP,Brisbane City - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+BRSP-4657,BRSP,Brisbane City - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+BRSP-4658,BRSP,Brisbane City - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+BRSP-4681,BRSP,Brisbane City - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+BRSP-4682,BRSP,Brisbane City - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+BRVL-4483,BRVL,Brisbane City - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+BRVL-4484,BRVL,Brisbane City - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+BRVL-4485,BRVL,Brisbane City - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+BRVL-4486,BRVL,Brisbane City - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+BRVL-4487,BRVL,Brisbane City - Varsity Lakes,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+CABR-4483,CABR,Caboolture - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CABR-4484,CABR,Caboolture - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CABR-4486,CABR,Caboolture - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CABR-4681,CABR,Caboolture - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CABR-4682,CABR,Caboolture - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CACA-4658,CACA,Caboolture - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CADB-4681,CADB,Caboolture - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CADB-4682,CADB,Caboolture - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4483,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4484,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4485,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4486,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4487,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4616,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4617,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4656,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4657,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4658,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4681,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CAIP-4682,CAIP,Caboolture - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CARW-4483,CARW,Caboolture - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CARW-4484,CARW,Caboolture - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CARW-4486,CARW,Caboolture - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CARW-4681,CARW,Caboolture - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CARW-4682,CARW,Caboolture - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,008752,FFFFFF
+CASP-4483,CASP,Caboolture - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,1578BE,FFFFFF
+CASP-4484,CASP,Caboolture - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,1578BE,FFFFFF
+CASP-4486,CASP,Caboolture - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,1578BE,FFFFFF
+CASP-4487,CASP,Caboolture - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,1578BE,FFFFFF
+CASP-4617,CASP,Caboolture - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,1578BE,FFFFFF
+CASP-4657,CASP,Caboolture - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,1578BE,FFFFFF
+CASP-4658,CASP,Caboolture - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,1578BE,FFFFFF
+CASP-4681,CASP,Caboolture - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,1578BE,FFFFFF
+CASP-4682,CASP,Caboolture - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,1578BE,FFFFFF
+CLBD-4681,CLBD,Cleveland - Airport,,2,https://www.translink.com.au,00447C,FFFFFF
+CLBD-4682,CLBD,Cleveland - Airport,,2,https://www.translink.com.au,00447C,FFFFFF
+CLBR-4483,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4484,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4485,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4486,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4487,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4616,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4617,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4656,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4657,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4658,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4681,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLBR-4682,CLBR,Cleveland - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLDB-4483,CLDB,Cleveland - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,A54399,FFFFFF
+CLDB-4484,CLDB,Cleveland - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,A54399,FFFFFF
+CLDB-4486,CLDB,Cleveland - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,A54399,FFFFFF
+CLFG-4681,CLFG,Cleveland - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+CLFG-4682,CLFG,Cleveland - Ferny Grove,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+CLSH-4483,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4484,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4485,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4486,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4487,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4616,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4617,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4656,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4657,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4658,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4681,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+CLSH-4682,CLSH,Cleveland - Shorncliffe,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+DBBN-4483,DBBN,Doomben - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,E31837,FFFFFF
+DBBN-4484,DBBN,Doomben - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,E31837,FFFFFF
+DBBN-4486,DBBN,Doomben - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,E31837,FFFFFF
+DBBR-4483,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBBR-4484,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBBR-4485,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBBR-4486,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBBR-4487,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBBR-4616,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBBR-4617,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBBR-4656,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBBR-4657,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBBR-4658,DBBR,Doomben - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,A54399,FFFFFF
+DBCA-4681,DBCA,Doomben - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,00447C,FFFFFF
+DBCA-4682,DBCA,Doomben - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/caboolture-line,00447C,FFFFFF
+DBCL-4483,DBCL,Doomben - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,00467F,FFFFFF
+DBCL-4484,DBCL,Doomben - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,00467F,FFFFFF
+DBCL-4486,DBCL,Doomben - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/doomben-line,00467F,FFFFFF
+FGBN-4483,FGBN,Ferny Grove - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBN-4484,FGBN,Ferny Grove - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBN-4485,FGBN,Ferny Grove - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBN-4486,FGBN,Ferny Grove - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBN-4487,FGBN,Ferny Grove - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4483,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4484,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4485,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4486,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4487,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4616,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4617,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4656,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4657,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4658,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4681,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGBR-4682,FGBR,Ferny Grove - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ferny-grove-line,E31837,FFFFFF
+FGCL-4681,FGCL,Ferny Grove - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+FGCL-4682,FGCL,Ferny Grove - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/cleveland-line,00467F,FFFFFF
+GYBR-4483,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4484,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4485,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4486,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4487,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4616,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4617,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4656,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4657,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4658,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4681,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+GYBR-4682,GYBR,Gympie North - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+IPBR-4483,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4484,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4485,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4486,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4487,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4616,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4617,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4656,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4657,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4658,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4681,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPBR-4682,IPBR,Ipswich - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4483,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4484,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4485,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4486,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4487,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4616,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4617,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4656,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4657,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4658,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4681,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPCA-4682,IPCA,Ipswich - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4483,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4484,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4485,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4486,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4487,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4616,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4617,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4656,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4657,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4658,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4681,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPNA-4682,IPNA,Ipswich - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRP-4483,IPRP,Ipswich - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+IPRP-4484,IPRP,Ipswich - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+IPRP-4486,IPRP,Ipswich - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+IPRP-4681,IPRP,Ipswich - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+IPRP-4682,IPRP,Ipswich - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+IPRW-4483,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4484,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4485,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4486,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4487,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4616,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4617,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4656,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4657,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4658,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4681,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+IPRW-4682,IPRW,Ipswich - Rosewood,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NABR-4483,NABR,Nambour - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+NABR-4484,NABR,Nambour - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+NABR-4486,NABR,Nambour - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,008752,FFFFFF
+NAIP-4483,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4484,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4485,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4486,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4487,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4616,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4617,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4656,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4657,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4658,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4681,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NAIP-4682,NAIP,Nambour - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+NASP-4483,NASP,Nambour - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,1578BE,FFFFFF
+NASP-4484,NASP,Nambour - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,1578BE,FFFFFF
+NASP-4486,NASP,Nambour - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,1578BE,FFFFFF
+NASP-4681,NASP,Nambour - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,1578BE,FFFFFF
+NASP-4682,NASP,Nambour - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/sunshine-coast-line,1578BE,FFFFFF
+RPBR-4483,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4484,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4485,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4486,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4487,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4616,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4617,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4656,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4657,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4658,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4681,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPBR-4682,RPBR,Redcliffe Peninsula - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+RPIP-4483,RPIP,Redcliffe Peninsula - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RPIP-4484,RPIP,Redcliffe Peninsula - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RPIP-4486,RPIP,Redcliffe Peninsula - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RPIP-4681,RPIP,Redcliffe Peninsula - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RPIP-4682,RPIP,Redcliffe Peninsula - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RPSP-4483,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4484,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4485,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4486,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4487,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4616,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4617,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4656,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4657,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4658,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4681,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RPSP-4682,RPSP,Redcliffe Peninsula - Springfield,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+RWBR-4483,RWBR,Rosewood - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWBR-4484,RWBR,Rosewood - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWBR-4486,RWBR,Rosewood - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWBR-4681,RWBR,Rosewood - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWBR-4682,RWBR,Rosewood - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWCA-4483,RWCA,Rosewood - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWCA-4484,RWCA,Rosewood - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWCA-4486,RWCA,Rosewood - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWCA-4681,RWCA,Rosewood - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWCA-4682,RWCA,Rosewood - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4483,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4484,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4485,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4486,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4487,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4616,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4617,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4656,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4657,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4658,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4681,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWIP-4682,RWIP,Rosewood - Ipswich,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWNA-4483,RWNA,Rosewood - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWNA-4484,RWNA,Rosewood - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWNA-4486,RWNA,Rosewood - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWNA-4681,RWNA,Rosewood - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWNA-4682,RWNA,Rosewood - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,008752,FFFFFF
+RWRP-4483,RWRP,Rosewood - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+RWRP-4484,RWRP,Rosewood - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+RWRP-4486,RWRP,Rosewood - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+RWRP-4681,RWRP,Rosewood - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+RWRP-4682,RWRP,Rosewood - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/ipswich-rosewood-line,1578BE,FFFFFF
+SHBR-4483,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4484,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4485,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4486,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4487,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4616,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4617,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4656,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4657,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4658,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4681,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHBR-4682,SHBR,Shorncliffe - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4483,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4484,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4485,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4486,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4487,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4616,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4617,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4656,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4657,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4658,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4681,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SHCL-4682,SHCL,Shorncliffe - Cleveland,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/shorncliffe-line,00467F,FFFFFF
+SPBR-4483,SPBR,Springfield - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+SPBR-4484,SPBR,Springfield - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+SPBR-4486,SPBR,Springfield - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+SPBR-4681,SPBR,Springfield - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+SPBR-4682,SPBR,Springfield - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,1578BE,FFFFFF
+SPCA-4483,SPCA,Springfield - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPCA-4484,SPCA,Springfield - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPCA-4486,SPCA,Springfield - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPCA-4487,SPCA,Springfield - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPCA-4617,SPCA,Springfield - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPCA-4657,SPCA,Springfield - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPCA-4658,SPCA,Springfield - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPCA-4681,SPCA,Springfield - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPCA-4682,SPCA,Springfield - Caboolture,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPNA-4483,SPNA,Springfield - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPNA-4484,SPNA,Springfield - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPNA-4486,SPNA,Springfield - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPNA-4487,SPNA,Springfield - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPNA-4617,SPNA,Springfield - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPNA-4657,SPNA,Springfield - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPNA-4658,SPNA,Springfield - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPNA-4681,SPNA,Springfield - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPNA-4682,SPNA,Springfield - Nambour,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/springfield-line,008752,FFFFFF
+SPRP-4483,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4484,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4485,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4486,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4487,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4616,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4617,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4656,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4657,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4658,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4681,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+SPRP-4682,SPRP,Springfield - Redcliffe Peninsula,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/redcliffe-peninsula-line,1578BE,FFFFFF
+VLBD-4483,VLBD,Varsity Lakes - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLBD-4484,VLBD,Varsity Lakes - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLBD-4485,VLBD,Varsity Lakes - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLBD-4486,VLBD,Varsity Lakes - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLBD-4487,VLBD,Varsity Lakes - Airport,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLBN-4616,VLBN,Varsity Lakes - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,00447C,FFFFFF
+VLBN-4617,VLBN,Varsity Lakes - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,00447C,FFFFFF
+VLBN-4656,VLBN,Varsity Lakes - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,00447C,FFFFFF
+VLBN-4657,VLBN,Varsity Lakes - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,00447C,FFFFFF
+VLBN-4658,VLBN,Varsity Lakes - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,00447C,FFFFFF
+VLBN-4681,VLBN,Varsity Lakes - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,00447C,FFFFFF
+VLBN-4682,VLBN,Varsity Lakes - Beenleigh,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,00447C,FFFFFF
+VLBR-4483,VLBR,Varsity Lakes - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLBR-4484,VLBR,Varsity Lakes - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLBR-4485,VLBR,Varsity Lakes - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLBR-4486,VLBR,Varsity Lakes - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLBR-4487,VLBR,Varsity Lakes - Brisbane City,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,FFC425,000000
+VLDB-4483,VLDB,Varsity Lakes - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,A54399,000000
+VLDB-4484,VLDB,Varsity Lakes - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,A54399,000000
+VLDB-4486,VLDB,Varsity Lakes - Doomben,,2,https://jp.translink.com.au/plan-your-journey/timetables/train/T/gold-coast-line,A54399,000000

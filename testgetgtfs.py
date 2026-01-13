@@ -17,14 +17,8 @@ def get_train_positions():
         if entity.HasField('vehicle'):
             v = entity.vehicle
             trains.append({
-                'id': v.vehicle.id,
-                'lat': v.position.latitude,
-                'lon': v.position.longitude,
                 'route_id': v.trip.route_id,
-                'trip_id': v.trip.trip_id,
                 'stop_id': v.stop_id if v.stop_id else None,
-                'current_status': v.current_status,
-                'timestamp': v.timestamp
             })
     return trains
 
