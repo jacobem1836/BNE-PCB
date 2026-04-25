@@ -21,7 +21,10 @@ Three phases in natural build order: first make the data correct and serveable o
   2. LEDs for stale vehicle entities (timestamp >5 min old) are suppressed — the bit is 0, not 1
   3. The endpoint continues returning the last valid bitmask during a TransLink API outage rather than an error or empty response
   4. The API is reachable from the public internet (Railway or Render) without a locally running device
-**Plans**: TBD
+**Plans**: 3 plans
+  - [ ] 01-01-PLAN.md — Rebuild unique_stations.txt with direction column + build LINES4 mapping
+  - [ ] 01-02-PLAN.md — Direction-aware pipeline: GTFS-RT fetch, staleness filter, last-good state, bit packing
+  - [ ] 01-03-PLAN.md — Flask app + Docker + Fly.io deploy (public /leds endpoint)
 
 ### Phase 2: ESP32 Firmware
 **Goal**: ESP32 fetches the LED bitmask every 30s and drives all 26 shift registers correctly, with resilient WiFi and graceful degradation
@@ -48,6 +51,6 @@ Three phases in natural build order: first make the data correct and serveable o
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Data Pipeline + Cloud API | 0/TBD | Not started | - |
+| 1. Data Pipeline + Cloud API | 0/3 | Not started | - |
 | 2. ESP32 Firmware | 0/TBD | Not started | - |
 | 3. PCB Hardware | 0/TBD | Not started | - |
