@@ -11,7 +11,7 @@
 - [ ] **DATA-02**: Pipeline parses protobuf feed to extract stop_id, route_id, direction_id per vehicle
 - [ ] **DATA-03**: Pipeline maps stop_id → parent station → LED index (inbound or outbound row)
 - [ ] **DATA-04**: Pipeline maps route_id → train line (using color/prefix codes)
-- [ ] **DATA-05**: Pipeline cross-references direction_id against trips.txt to determine inbound vs. outbound reliably
+- [ ] **DATA-05**: Direction is determined from the 4-char route_id prefix (SOURCE+DEST encoding); no direction_id or trips.txt cross-reference is required.
 - [ ] **DATA-06**: Pipeline suppresses LEDs for vehicle entities with individual timestamp >5 minutes old (stale position)
 - [ ] **DATA-07**: Pipeline retains last good LED state and serves it during TransLink API failure (display stays lit, not dark)
 
@@ -95,4 +95,4 @@
 
 ---
 *Requirements defined: 2026-04-22*
-*Last updated: 2026-04-22 after initial definition*
+*Last updated: 2026-04-25 — DATA-05 revised to reflect locked decision D-01 (4-char prefix encoding, no trips.txt)*
