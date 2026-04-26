@@ -133,4 +133,55 @@ def _set_bitmask(data: bytes) -> None:
         _bitmask = data
 
 
-# update() and start_polling() implemented in Task 2 below.
+def compute_bitmask_from_feed(feed_bytes: bytes, now: Optional[float] = None) -> bytes:
+    """Pure function: parse protobuf, apply staleness, build bitmask.
+
+    Separated from update() for testability (no HTTP).
+    """
+    feed = gtfs_realtime_pb2.FeedMessage()
+    feed.ParseFromString(feed_bytes)
+    led_state = [0] * LED_COUNT
+    for entity in feed.entity:
+        if not entity.HasField('vehicle'):
+            continue
+        v = entity.vehicle
+        if is_stale(v.timestamp, now):
+            continue
+        stop_id = v.stop_id if v.HasField('stop_id') else None
+        route_id = v.trip.route_id if v.HasField('trip') and v.trip.HasField('route_id') else None
+        idx = get_led_index(stop_id, route_id)
+        if idx is not None:
+            led_state[idx] = 1
+    return pack_led_state(led_state, BITMASK_BYTES)
+
+
+def update() -> bool:
+    """Fetch GTFS-RT, compute bitmask, replace global on success.
+
+    Returns True on success, False on failure. On failure the previous
+    bitmask is PRESERVED (DATA-07).
+    """
+    try:
+        response = requests.get(GTFS_URL, timeout=10)
+    except requests.RequestException:
+        return False
+    if response.status_code != 200:
+        return False
+    try:
+        new_bitmask = compute_bitmask_from_feed(response.content)
+    except Exception:
+        # Malformed protobuf — preserve last-good
+        return False
+    _set_bitmask(new_bitmask)
+    return True
+
+
+def start_polling(interval: int = POLL_INTERVAL) -> threading.Thread:
+    """Launch a daemon thread that calls update() forever every `interval` seconds."""
+    def loop():
+        while True:
+            update()
+            time.sleep(interval)
+    t = threading.Thread(target=loop, daemon=True, name="gtfs-poller")
+    t.start()
+    return t
