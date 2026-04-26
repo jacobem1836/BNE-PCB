@@ -121,5 +121,5 @@ class TestLoaders(unittest.TestCase):
         from api.pipeline import load_station_ids
         result = load_station_ids()
         self.assertGreater(len(result), 0)
-        # Check 600016 → place_censta
-        self.assertEqual(result.get('600016'), 'place_censta')
+        # Check 600016 → censta (place_ prefix stripped to match unique_stations.txt)
+        self.assertEqual(result.get('600016'), 'censta')
