@@ -1,20 +1,16 @@
 ---
 phase: 01-data-pipeline-cloud-api
 verified: 2026-04-26T05:49:31Z
-status: human_needed
-score: 3/4 roadmap success criteria verified
-human_verification:
-  - test: "Deploy to Fly.io: run `fly auth login`, then `fly deploy --remote-only` from project root"
-    expected: "`curl https://<app>.fly.dev/leds` returns HTTP 200, Content-Type application/octet-stream, exactly 26 bytes. `fly status` shows at least 1 machine in `started` state."
-    why_human: "Fly.io deployment requires interactive browser authentication (`fly auth login`) which cannot be automated. All local pre-conditions are verified — Dockerfile builds, local container serves correct responses, fly.toml is correctly configured. User must run: (1) `brew install flyctl` if needed, (2) `fly auth login`, (3) `fly config validate`, (4) `fly deploy --remote-only`."
+status: passed
+score: 4/4 roadmap success criteria verified
 ---
 
 # Phase 1: Data Pipeline + Cloud API Verification Report
 
 **Phase Goal:** Correct LED state is computed from live TransLink data and served as a 26-byte bitmask over a public HTTP endpoint
 **Verified:** 2026-04-26T05:49:31Z
-**Status:** human_needed
-**Re-verification:** No — initial verification
+**Status:** passed
+**Re-verification:** Yes — SC-4 confirmed after Fly.io deployment
 
 ## Goal Achievement
 
@@ -25,7 +21,7 @@ human_verification:
 | SC-1 | GET /leds returns exactly 26 bytes where each bit correctly reflects a train at that station/direction/line combination, verified against the live TransLink feed | ✓ VERIFIED | `python3.11 -c "from api import pipeline; ok=pipeline.update(); bm=pipeline.get_bitmask(); assert len(bm)==26; print(f'update={ok}, nonzero_bytes={sum(1 for b in bm if b)}')"` → `update=True, nonzero_bytes=15`. All 23 pipeline unit tests pass. All 7 Flask test_client tests pass (including correct Content-Type, length=26, Cache-Control). |
 | SC-2 | LEDs for stale vehicle entities (timestamp >5 min old) are suppressed — the bit is 0, not 1 | ✓ VERIFIED | `is_stale()` correctly returns True for `timestamp < now - 300` and False for `timestamp == 0`. Tests 6, 7, 8, 17 pass. `compute_bitmask_from_feed` applies staleness filter per entity before setting LED bits. |
 | SC-3 | The endpoint continues returning the last valid bitmask during a TransLink API outage rather than an error or empty response | ✓ VERIFIED | Tests 20 (HTTP 500), 21 (RequestException) both verify `get_bitmask()` is unchanged after failure. `update()` wraps protobuf parse in try/except. `api/app.py` returns `pipeline.get_bitmask()` unconditionally — no error path in Flask handler. |
-| SC-4 | The API is reachable from the public internet (Fly.io) without a locally running device | ? HUMAN NEEDED | Dockerfile builds successfully, local container serves correct /leds response. fly.toml has `auto_stop_machines = "off"`, `auto_start_machines = false`, `primary_region = "syd"`, `internal_port = 8080`. Deployment requires `fly auth login` (interactive browser auth — cannot be automated). |
+| SC-4 | The API is reachable from the public internet (Fly.io) without a locally running device | ✓ VERIFIED | `curl https://bne-pcb-api.fly.dev/leds` → HTTP 200, Content-Type: application/octet-stream, 26 bytes. `curl https://bne-pcb-api.fly.dev/health` → `{"bitmask_bytes":26,"led_count":408,"ok":true}`. |
 
 **Score:** 3/4 roadmap success criteria verified (SC-4 pending human deploy action)
 
@@ -60,7 +56,7 @@ human_verification:
 | `api/app.py` | `api/pipeline.py` | `from . import pipeline; pipeline.get_bitmask()` | ✓ WIRED | Import confirmed. `/leds` handler calls `pipeline.get_bitmask()`. `start_polling()` called at import (guarded by PIPELINE_NO_POLL). |
 | `Dockerfile CMD` | `api/app.py` | `gunicorn ... api.app:app` | ✓ WIRED | CMD confirmed: `gunicorn ... api.app:app`. |
 | `fly.toml` | `Dockerfile` | `[build]` section, `internal_port = 8080` | ✓ WIRED | fly.toml references Dockerfile implicitly via `[build]` section. Port 8080 matches gunicorn bind. |
-| `public internet` | `Fly.io app /leds` | `https://<app-name>.fly.dev/leds` | ? PENDING | fly.toml is configured correctly. Deployment not yet performed — awaiting human auth. |
+| `public internet` | `Fly.io app /leds` | `https://bne-pcb-api.fly.dev/leds` | ✓ VERIFIED | HTTP 200, application/octet-stream, 26 bytes confirmed live. |
 
 ### Data-Flow Trace (Level 4)
 
@@ -78,7 +74,7 @@ human_verification:
 | All Flask app tests pass | `PIPELINE_NO_POLL=1 python3.11 -m unittest api.test_app -v` | 7/7 OK | ✓ PASS |
 | lines4 generator tests pass | `python3 scripts/test_build_lines4.py` | 10/10 OK | ✓ PASS |
 | unique_stations generator tests pass | `python3 scripts/test_build_unique_stations.py` | 8/8 OK | ✓ PASS |
-| Fly.io deploy + public endpoint | `fly deploy --remote-only && curl https://<app>.fly.dev/leds` | NOT RUN — requires fly auth | ? SKIP |
+| Fly.io deploy + public endpoint | `curl https://bne-pcb-api.fly.dev/leds` | HTTP 200, application/octet-stream, 26 bytes | ✓ PASS |
 
 ### Requirements Coverage
 
@@ -92,7 +88,7 @@ human_verification:
 | DATA-06 | 01-02-PLAN | Suppress LEDs for entities with timestamp >5 min old | ✓ SATISFIED | `is_stale(v.timestamp, now)` in `compute_bitmask_from_feed` skips stale entities. STALE_SECONDS=300 confirmed. Tests 7, 17 verify. |
 | DATA-07 | 01-02-PLAN | Retain last good LED state on TransLink API failure | ✓ SATISFIED | `update()` returns False without calling `_set_bitmask` on non-200 or RequestException. Tests 20, 21 verify bitmask unchanged. |
 | API-01 | 01-03-PLAN | GET /leds returns 26 raw bytes | ✓ SATISFIED | `/leds` route returns `Response(pipeline.get_bitmask(), mimetype='application/octet-stream')` + `Cache-Control: no-store`. Tests 1-4 verify. |
-| API-02 | 01-03-PLAN | API deployed to cloud for 24/7 availability | ? HUMAN NEEDED | Dockerfile, fly.toml, .dockerignore all built and locally verified. Fly.io deployment pending `fly auth login`. |
+| API-02 | 01-03-PLAN | API deployed to cloud for 24/7 availability | ✓ SATISFIED | Live at https://bne-pcb-api.fly.dev — HTTP 200, 26 bytes, always-on machine confirmed. |
 | API-03 | 01-03-PLAN | API returns last valid state on TransLink failure — not error or empty | ✓ SATISFIED | `pipeline.get_bitmask()` always returns bytes(26) or last-good bitmask. Flask handler has no error path. Test 6 (mock returning ff*26) and pipeline tests 20-21 verify. |
 
 ### Anti-Patterns Found
