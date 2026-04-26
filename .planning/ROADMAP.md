@@ -6,7 +6,7 @@ Three phases in natural build order: first make the data correct and serveable o
 
 ## Phases
 
-- [ ] **Phase 1: Data Pipeline + Cloud API** - Correct LED bitmask served over HTTP 24/7
+- [x] **Phase 1: Data Pipeline + Cloud API** - Correct LED bitmask served over HTTP 24/7
 - [ ] **Phase 2: ESP32 Firmware** - ESP32 fetches state and drives shift registers correctly
 - [ ] **Phase 3: PCB Hardware** - Physical board designed, assembled, and displaying live trains
 
@@ -51,6 +51,6 @@ Three phases in natural build order: first make the data correct and serveable o
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Data Pipeline + Cloud API | 0/3 | Not started | - |
+| 1. Data Pipeline + Cloud API | 3/3 | Complete ✓ | 2026-04-26 |
 | 2. ESP32 Firmware | 0/TBD | Not started | - |
 | 3. PCB Hardware | 0/TBD | Not started | - |
