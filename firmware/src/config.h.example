@@ -1,0 +1,30 @@
+// Copy this file to config.h and fill in real values.
+// config.h is gitignored — DO NOT commit it.
+#pragma once
+
+// ---- WiFi credentials ----
+#define WIFI_SSID       "your-ssid"
+#define WIFI_PASS       "your-password"
+
+// ---- Cloud API (Phase 1 Fly.io endpoint) ----
+// Use the full HTTPS URL — Fly.io serves HTTPS by default (RESEARCH Pitfall 1).
+#define API_URL         "https://your-fly-app.fly.dev/leds"
+
+// ---- GPIO pins (Claude's discretion per CONTEXT) ----
+// SPI MOSI=23 and SCLK=18 are LOCKED in CONTEXT and not configurable here.
+#define LATCH_PIN       5    // 74AHCT595 RCLK — toggled after each 26-byte SPI burst
+#define STATUS_LED_PIN  2    // Onboard LED on most ESP32 devkits
+
+// ---- Tunables ----
+#define SPI_FREQ_HZ           1000000UL  // 1 MHz — conservative for 26-chip chain (RESEARCH A1)
+#define HTTP_CONNECT_TIMEOUT  5000       // ms — TCP handshake
+#define HTTP_READ_TIMEOUT     10000      // ms — response read
+#define POLL_INTERVAL_MS      30000UL    // FIRM-01: 30s
+#define CLEAR_TIMEOUT_MS      90000UL    // FIRM-04: 90s
+#define WIFI_RETRY_INTERVAL   5000UL     // FIRM-03: 5s reconnect attempts
+#define WDT_TIMEOUT_MS        30000      // 30s hardware WDT
+#define LED_BUF_SIZE          26         // 26 bytes = 208 bits = 26 shift registers
+
+// ---- Status LED blink intervals (FIRM-05) ----
+#define LED_BLINK_SLOW_MS     1000   // connected, no data
+#define LED_BLINK_FAST_MS     250    // disconnected
