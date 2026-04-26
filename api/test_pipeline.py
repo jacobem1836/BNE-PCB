@@ -123,3 +123,134 @@ class TestLoaders(unittest.TestCase):
         self.assertGreater(len(result), 0)
         # Check 600016 → censta (place_ prefix stripped to match unique_stations.txt)
         self.assertEqual(result.get('600016'), 'censta')
+
+
+# --- Helper for Task 2 tests ---
+
+def _make_feed(stop_id: str, route_id: str, timestamp: int = 0) -> bytes:
+    """Build a minimal GTFS-RT FeedMessage with one vehicle entity."""
+    from google.transit import gtfs_realtime_pb2
+    feed = gtfs_realtime_pb2.FeedMessage()
+    feed.header.gtfs_realtime_version = "2.0"
+    e = feed.entity.add()
+    e.id = "test"
+    e.vehicle.stop_id = stop_id
+    e.vehicle.trip.route_id = route_id
+    e.vehicle.timestamp = timestamp
+    return feed.SerializeToString()
+
+
+class TestComputeBitmaskFromFeed(unittest.TestCase):
+    """Tests 16-19: compute_bitmask_from_feed pure function."""
+
+    def test_16_known_entity_sets_bit(self):
+        """Test 16: entity at known stop on known route → corresponding bit set."""
+        from api.pipeline import compute_bitmask_from_feed, get_led_index
+        # 600016 (Central), BRVL-4483 → LED index 81, timestamp=0 (fresh)
+        feed_bytes = _make_feed('600016', 'BRVL-4483', timestamp=0)
+        bitmask = compute_bitmask_from_feed(feed_bytes, now=1700000000)
+        self.assertEqual(len(bitmask), 26)
+        # LED index 81: byte 10 (81//8=10), bit 1 (81%8=1) → 0x02
+        self.assertEqual(bitmask[10] & (1 << (81 % 8)), 1 << (81 % 8))
+
+    def test_17_stale_entity_excluded(self):
+        """Test 17: entity with timestamp > 5 min old → bit NOT set."""
+        from api.pipeline import compute_bitmask_from_feed
+        now = 1700000000
+        stale_ts = now - 400  # 400 seconds > STALE_SECONDS=300
+        feed_bytes = _make_feed('600016', 'BRVL-4483', timestamp=stale_ts)
+        bitmask = compute_bitmask_from_feed(feed_bytes, now=now)
+        self.assertEqual(len(bitmask), 26)
+        # Bit should NOT be set
+        self.assertEqual(bitmask[10] & (1 << (81 % 8)), 0)
+
+    def test_18_timestamp_zero_treated_as_fresh(self):
+        """Test 18: entity with timestamp=0 → bit IS set (treated as fresh)."""
+        from api.pipeline import compute_bitmask_from_feed
+        feed_bytes = _make_feed('600016', 'BRVL-4483', timestamp=0)
+        bitmask = compute_bitmask_from_feed(feed_bytes, now=1700000000)
+        self.assertEqual(bitmask[10] & (1 << (81 % 8)), 1 << (81 % 8))
+
+    def test_19_unknown_stop_produces_zero_bitmask(self):
+        """Test 19: entity with unknown stop_id → bitmask all zeros."""
+        from api.pipeline import compute_bitmask_from_feed
+        feed_bytes = _make_feed('999999', 'BRVL-4483', timestamp=0)
+        bitmask = compute_bitmask_from_feed(feed_bytes, now=1700000000)
+        self.assertEqual(bitmask, bytes(26))
+
+
+class TestUpdateLastGoodState(unittest.TestCase):
+    """Tests 20-23: update() last-good-state preservation and success path."""
+
+    def setUp(self):
+        """Reset pipeline bitmask to zeros before each test."""
+        import api.pipeline as pl
+        pl._set_bitmask(bytes(26))
+
+    def test_20_status_500_returns_false_preserves_bitmask(self):
+        """Test 20: HTTP 500 → update() returns False, bitmask unchanged."""
+        import api.pipeline as pl
+        from unittest.mock import patch, MagicMock
+        prior_bitmask = pl.get_bitmask()
+        mock_response = MagicMock()
+        mock_response.status_code = 500
+        with patch('api.pipeline.requests.get', return_value=mock_response):
+            result = pl.update()
+        self.assertFalse(result)
+        self.assertEqual(pl.get_bitmask(), prior_bitmask)
+
+    def test_21_request_exception_returns_false_preserves_bitmask(self):
+        """Test 21: RequestException → update() returns False, bitmask unchanged."""
+        import api.pipeline as pl
+        from unittest.mock import patch
+        prior_bitmask = pl.get_bitmask()
+        with patch('api.pipeline.requests.get', side_effect=pl.requests.RequestException("conn error")):
+            result = pl.update()
+        self.assertFalse(result)
+        self.assertEqual(pl.get_bitmask(), prior_bitmask)
+
+    def test_22_success_returns_true_and_updates_bitmask(self):
+        """Test 22: valid 200 response with known entity → returns True, bitmask updated."""
+        import api.pipeline as pl
+        from unittest.mock import patch, MagicMock
+        feed_bytes = _make_feed('600016', 'BRVL-4483', timestamp=0)
+        mock_response = MagicMock()
+        mock_response.status_code = 200
+        mock_response.content = feed_bytes
+        with patch('api.pipeline.requests.get', return_value=mock_response):
+            result = pl.update()
+        self.assertTrue(result)
+        bitmask = pl.get_bitmask()
+        self.assertEqual(len(bitmask), 26)
+        # LED 81 should be set
+        self.assertEqual(bitmask[10] & (1 << (81 % 8)), 1 << (81 % 8))
+
+    def test_23_second_update_replaces_not_merges(self):
+        """Test 23: second update() replaces bitmask, not merges with first result."""
+        import api.pipeline as pl
+        from unittest.mock import patch, MagicMock
+        # First call: known entity at Central (BRVL)
+        feed1 = _make_feed('600016', 'BRVL-4483', timestamp=0)
+        mock1 = MagicMock()
+        mock1.status_code = 200
+        mock1.content = feed1
+        with patch('api.pipeline.requests.get', return_value=mock1):
+            pl.update()
+        bitmask_after_first = pl.get_bitmask()
+        # Central BRVL LED should be set
+        self.assertNotEqual(bitmask_after_first, bytes(26))
+
+        # Second call: empty feed (no entities)
+        from google.transit import gtfs_realtime_pb2
+        empty_feed = gtfs_realtime_pb2.FeedMessage()
+        empty_feed.header.gtfs_realtime_version = "2.0"
+        mock2 = MagicMock()
+        mock2.status_code = 200
+        mock2.content = empty_feed.SerializeToString()
+        with patch('api.pipeline.requests.get', return_value=mock2):
+            pl.update()
+        bitmask_after_second = pl.get_bitmask()
+        # Second update produces all-zero bitmask (empty feed)
+        self.assertEqual(bitmask_after_second, bytes(26))
+        # State replaced not merged: first LED should now be 0
+        self.assertEqual(bitmask_after_second[10] & (1 << (81 % 8)), 0)
