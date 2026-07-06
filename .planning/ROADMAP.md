@@ -36,8 +36,8 @@ Three phases in natural build order: first make the data correct and serveable o
   3. Blocking the HTTP endpoint for >90s causes all LEDs to clear; restoring it causes LEDs to resume without intervention
   4. The WiFi status LED visually distinguishes connected, disconnected, and no-data states
 **Plans**: 3 plans
-  - [ ] 02-01-PLAN.md — PlatformIO scaffold + config.h.example template (pioarduino arduino-esp32 3.x)
-  - [ ] 02-02-PLAN.md — Core firmware: WiFi reconnect + HTTPS fetch + VSPI shift-out + WDT + 90s timeout + status LED
+  - [x] 02-01-PLAN.md — PlatformIO scaffold + config.h.example template (pioarduino arduino-esp32 3.x)
+  - [x] 02-02-PLAN.md — Core firmware: WiFi reconnect + HTTPS fetch + VSPI shift-out + WDT + 90s timeout + status LED
   - [ ] 02-03-PLAN.md — Hardware verification on ESP32 + breadboarded 74AHCT595 against live Fly.io endpoint
 
 ### Phase 3: PCB Hardware

@@ -7,9 +7,9 @@ LINES = {
     'BN': 'RED',
     'FG': 'RED',
     
-    # Springfield/Redcliffe Peninsula - LIGHT_BLUE
-    'SP': 'LIGHT_BLUE',
-    'RP': 'LIGHT_BLUE',
+    # Springfield/Redcliffe Peninsula - TEAL
+    'SP': 'TEAL',
+    'RP': 'TEAL',
     
     # Cleveland/Shorncliffe - BLUE
     'CL': 'BLUE',
